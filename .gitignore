@@ -1,0 +1,59 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+main
+program
+
+# Build directories
+obj/
+output/
+build/
+dist/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Shared objects
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Debugging files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Temporary files
+*.tmp
+*.temp
+tempCodeRunnerFile.cpp
+*.log
+
+# OS specific
+Thumbs.db
+.DS_Store
+*.bak
+
+# Large datasets (optional - uncomment if needed)
+# datasets/**/*.npy
+# models/**/*.npy
+
+# Backup files
+*~
+*.backup
